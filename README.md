@@ -1,2 +1,3 @@
 # CI-with-Jenkins-in-GCP-Demo
-Test CI 1
+Continuous Integration Test 1
+
